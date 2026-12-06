@@ -1,0 +1,23 @@
+# くらしのアプリ棚
+
+> 個人開発でつくった暮らしの iOS アプリ3本(コイマチ・GLP-1トラッカー・ずきぷか)の紹介サイト。広告で邪魔をしない・登録を強要しない・データは利用者のもの、を方針にしている。
+
+## アプリ
+- [コイマチ(婚活イベント・自治体の婚活支援を探す)](https://kurashi.clawtechjp.com/koimachi/)
+- [GLP-1トラッカー(投与と体重の記録)](https://kurashi.clawtechjp.com/glp1/)
+- [ずきぷか(気圧と頭痛の記録)](https://kurashi.clawtechjp.com/zukipuka/)
+
+## 解説(コラム)
+- [婚活イベントの選び方](https://kurashi.clawtechjp.com/koimachi/column/konkatsu-event-guide/)
+- [自治体の婚活支援](https://kurashi.clawtechjp.com/koimachi/column/jichitai-konkatsu/)
+- [マッチングアプリに疲れた時](https://kurashi.clawtechjp.com/koimachi/column/matching-app-tsukareta/)
+- [GLP-1 の記録アプリの選び方](https://kurashi.clawtechjp.com/glp1/column/glp1-app-erabikata/)
+- [投与の管理の工夫](https://kurashi.clawtechjp.com/glp1/column/toyo-kanri-kufuu/)
+- [気圧アプリの比較](https://kurashi.clawtechjp.com/zukipuka/column/kiatsu-app-hikaku/)
+- [無料の気圧アプリで確かめる点](https://kurashi.clawtechjp.com/zukipuka/column/kiatsu-app-muryo-check/)
+- [頭痛の記録の付け方](https://kurashi.clawtechjp.com/zukipuka/column/zutsuu-kiroku-tsukekata/)
+
+## 注意
+- 医療の助言ではない。体調や薬のことは医師・薬剤師に相談する。
+- 運営について: https://kurashi.clawtechjp.com/about/ / プライバシー: https://kurashi.clawtechjp.com/privacy/
+- サイトマップ: https://kurashi.clawtechjp.com/sitemap.xml
