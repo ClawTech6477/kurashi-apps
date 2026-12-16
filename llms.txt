@@ -1,11 +1,13 @@
 # くらしのアプリ棚
 
-> 個人開発でつくった暮らしの iOS アプリ3本(コイマチ・GLP-1トラッカー・ずきぷか)の紹介サイト。広告で邪魔をしない・登録を強要しない・データは利用者のもの、を方針にしている。
+> 個人開発でつくった暮らしの iOS アプリ5本(コイマチ・GLP-1トラッカー・ずきぷか・ADHD手帳・師長のシフト表)の紹介サイト。広告で邪魔をしない・登録を強要しない・データは利用者のもの、を方針にしている。
 
 ## アプリ
 - [コイマチ(婚活イベント・自治体の婚活支援を探す)](https://kurashi.clawtechjp.com/koimachi/)
 - [GLP-1トラッカー(投与と体重の記録)](https://kurashi.clawtechjp.com/glp1/)
 - [ずきぷか(気圧と頭痛の記録)](https://kurashi.clawtechjp.com/zukipuka/)
+- [ADHD手帳(やること3つと気分の記録)](https://kurashi.clawtechjp.com/adhd/)
+- [師長のシフト表(看護師の勤務表の自動作成)](https://kurashi.clawtechjp.com/shift/)
 
 ## 解説(コラム)
 - [婚活イベントの選び方](https://kurashi.clawtechjp.com/koimachi/column/konkatsu-event-guide/)

@@ -32,6 +32,10 @@
   --zuki-pink: #f0a8c8;
   --zuki-soft: #f1edfb;
   --zuki-line: #cfc2ef;
+  --adhd: #3f7d58;
+  --adhd-soft: #e7f2ea;
+  --shift: #8b2f2f;
+  --shift-soft: #f6e7e5;
 
   /* --- タイポグラフィ --- */
   --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
@@ -59,6 +63,10 @@
     --koimachi-soft: #3a2129;
     --glp1-soft: #29211d;
     --zuki-soft: #29253a;
+  --adhd-soft: #1f2b23;
+  --shift-soft: #2e2120;
+    --adhd-soft: #1f2b23;
+    --shift-soft: #2e2120;
     color-scheme: dark;
   }
 }
@@ -76,6 +84,8 @@
   --koimachi-soft: #3a2129;
   --glp1-soft: #29211d;
   --zuki-soft: #29253a;
+  --adhd-soft: #1f2b23;
+  --shift-soft: #2e2120;
   color-scheme: dark;
 }
 
@@ -892,4 +902,17 @@ footer .foot-links {
 
 @media (prefers-color-scheme: dark) {
   .hero__img { filter: brightness(0.86); }
+}
+
+/* 2026-12-17 ADHD手帳・師長のシフト表を棚に追加 */
+.tab--adhd .tab__dot{background:var(--adhd)}.tab--adhd.is-current{background:var(--adhd)}
+.tab--shift .tab__dot{background:var(--shift)}.tab--shift.is-current{background:var(--shift)}
+.app-card--adhd{--card-accent:var(--adhd)}.app-card--shift{--card-accent:var(--shift)}
+.app-card--adhd .tag{background:var(--adhd-soft);color:#2c5a3f}.app-card--shift .tag{background:var(--shift-soft);color:#6e2424}
+@media (prefers-color-scheme: dark){.app-card--adhd .tag{color:#a9d8bb}.app-card--shift .tag{color:#e6b3ad}}
+/* 2026-12-17 タブが5つになったのでスマホ幅では横に流す(ページ全体ははみ出さない) */
+@media (max-width: 760px){
+  .tabnav__inner{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .tabnav__inner::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;white-space:nowrap}
 }
