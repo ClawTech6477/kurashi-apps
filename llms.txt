@@ -7,7 +7,7 @@
 - [GLP-1トラッカー(投与と体重の記録)](https://kurashi.clawtechjp.com/glp1/)
 - [ずきぷか(気圧と頭痛の記録)](https://kurashi.clawtechjp.com/zukipuka/)
 - [ADHD手帳(やること3つと気分の記録)](https://kurashi.clawtechjp.com/adhd/)
-- [師長のシフト表(看護師の勤務表の自動作成)](https://kurashi.clawtechjp.com/shift/)
+- [師長のシフト表(看護師の勤務表の自動作成)](https://kurashi.clawtechjp.com/nurse-shift/)
 
 ## 解説(コラム)
 - [婚活イベントの選び方](https://kurashi.clawtechjp.com/koimachi/column/konkatsu-event-guide/)
