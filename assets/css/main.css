@@ -36,6 +36,8 @@
   --adhd-soft: #e7f2ea;
   --shift: #8b2f2f;
   --shift-soft: #f6e7e5;
+  --gacha: #0f766e;
+  --gacha-soft: #e2f3f0;
 
   /* --- タイポグラフィ --- */
   --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
@@ -65,8 +67,11 @@
     --zuki-soft: #29253a;
   --adhd-soft: #1f2b23;
   --shift-soft: #2e2120;
+  --gacha-soft: #1a2b29;
     --adhd-soft: #1f2b23;
     --shift-soft: #2e2120;
+    --gacha-soft: #1a2b29;
+  --gacha-soft: #1a2b29;
     color-scheme: dark;
   }
 }
@@ -86,6 +91,7 @@
   --zuki-soft: #29253a;
   --adhd-soft: #1f2b23;
   --shift-soft: #2e2120;
+  --gacha-soft: #1a2b29;
   color-scheme: dark;
 }
 
@@ -916,3 +922,8 @@ footer .foot-links {
   .tabnav__inner::-webkit-scrollbar{display:none}
   .tab{flex:0 0 auto;white-space:nowrap}
 }
+
+.tab--gacha .tab__dot{background:var(--gacha)}.tab--gacha.is-current{background:var(--gacha)}
+.app-card--gacha{--card-accent:var(--gacha)}
+.app-card--gacha .tag{background:var(--gacha-soft);color:#0b5952}
+@media (prefers-color-scheme: dark){.app-card--gacha .tag{color:#9fe3d8}}
