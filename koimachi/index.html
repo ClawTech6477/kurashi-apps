@@ -36,7 +36,7 @@
 <main style="--accent: var(--koimachi); --accent-soft: var(--koimachi-soft);">
   <div class="wrap wrap--narrow">
     <section class="hero">
-      <img src="/assets/img/icon-koimachi.png" alt="コイマチのアイコン" width="64" height="64" style="border-radius:16px;margin-bottom:22px;">
+      <img src="/assets/img/icon-koimachi-192.webp" alt="コイマチのアイコン" width="64" height="64" style="border-radius:16px;margin-bottom:22px;">
       <p class="hero__eyebrow">婚活・恋活イベント検索アプリ</p>
       <h1>行くか迷う前に、まず一覧で見てみる。</h1>
       <p class="lede">全国の婚活イベントを横断検索。申込みは、各主催者のページで。コイマチは「人」ではなく「イベント」を探すためのアプリです。</p>
@@ -47,7 +47,7 @@
   </a>
 </div>
 <p class="trust-line">個人開発の小さなアプリです。<a href="/about/">運営者について →</a></p>
-      <div class="screens"><img src="/assets/img/screens/koimachi-1-feed.png" alt="コイマチのイベント一覧画面" loading="lazy" width="520" height="1125"><img src="/assets/img/screens/koimachi-2-filter.png" alt="カテゴリで絞り込む画面" loading="lazy" width="520" height="1125"><img src="/assets/img/screens/koimachi-3-search.png" alt="キーワード検索画面" loading="lazy" width="520" height="1125"><img src="/assets/img/screens/koimachi-4-bookmarks.png" alt="気になるリスト画面" loading="lazy" width="520" height="1125"></div>
+      <!-- 2026-12-20: 1枚目はスマホの最初の画面に入る(LCP の要素)ので遅延読み込みを外して先に取る。4枚とも PNG→WebP、アイコンは表示64pxに合わせ192pxへ(LCP 9.3 s の直し) --><div class="screens"><img src="/assets/img/screens/koimachi-1-feed.webp" alt="コイマチのイベント一覧画面" fetchpriority="high" decoding="async" width="520" height="1125"><img src="/assets/img/screens/koimachi-2-filter.webp" alt="カテゴリで絞り込む画面" loading="lazy" width="520" height="1125"><img src="/assets/img/screens/koimachi-3-search.webp" alt="キーワード検索画面" loading="lazy" width="520" height="1125"><img src="/assets/img/screens/koimachi-4-bookmarks.webp" alt="気になるリスト画面" loading="lazy" width="520" height="1125"></div>
     </section>
 
     <section class="section">
