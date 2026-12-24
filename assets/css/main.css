@@ -944,3 +944,19 @@ footer .foot-links {
 .need:hover{border-color:var(--c)}
 .need--koimachi{--c:var(--koimachi)}.need--glp1{--c:var(--glp1)}.need--zuki{--c:var(--zuki)}.need--adhd{--c:var(--adhd)}.need--shift{--c:var(--shift)}.need--gacha{--c:var(--gacha)}
 @media (max-width: 560px){.hero{padding-top:36px}.hero h1{font-size:26px;margin-bottom:16px}.hero__eyebrow{margin-bottom:10px}}
+
+/* 2026-12-24 スマホで読みやすく・押しやすく */
+.faq details{padding:0}
+.faq summary{min-height:52px;padding:14px 0;align-items:center}
+.faq details p{margin:0 0 18px 32px}
+.trust-line + .trust-line{margin-top:6px}
+.trust-line a{display:inline-block;padding:4px 0}
+.tile__icon:has(> .tile__dot){display:none}
+footer .foot-links{gap:4px 18px}
+footer .foot-links a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:640px){
+  /* 今見ているアプリのタブを、名前のすぐ右に出す(画面の外に隠れていた) */
+  .tabnav__brand{order:-2}
+  .tab.is-current{order:-1}
+}
+.llmo-q > summary{min-height:44px;padding:9px 0;cursor:pointer}
