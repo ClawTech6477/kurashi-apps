@@ -927,3 +927,20 @@ footer .foot-links {
 .app-card--gacha{--card-accent:var(--gacha)}
 .app-card--gacha .tag{background:var(--gacha-soft);color:#0b5952}
 @media (prefers-color-scheme: dark){.app-card--gacha .tag{color:#9fe3d8}}
+
+/* 2026-12-24 スマホで、サイト名が1行を占めて6つのアプリのタブが右の画面外に隠れていた。サイト名を縮め、すぐ右からタブを見せる */
+@media (max-width: 760px){
+  .tabnav__brand{flex:0 0 auto;margin-right:4px;font-size:14px;padding-bottom:12px}
+}
+@media (max-width: 560px){
+  .tab,.tab.is-current{flex:0 0 auto;padding:13px 12px 14px}
+}
+/* 2026-12-24 トップの選び口。約束の言葉と絵だけで、何のアプリがあるかが最初の画面に無かった */
+.needs{margin:0 0 28px}
+.needs__t{margin:0 0 10px;font-family:var(--font-display);font-weight:700;font-size:15px}
+.needs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px}
+.need{--c:var(--ink);display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:9px 10px 9px 12px;border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:10px;background:var(--paper-raised);color:var(--ink);text-decoration:none;line-height:1.4;height:100%}
+.need b{font-size:14px}.need span{font-size:12px;color:var(--ink-soft)}
+.need:hover{border-color:var(--c)}
+.need--koimachi{--c:var(--koimachi)}.need--glp1{--c:var(--glp1)}.need--zuki{--c:var(--zuki)}.need--adhd{--c:var(--adhd)}.need--shift{--c:var(--shift)}.need--gacha{--c:var(--gacha)}
+@media (max-width: 560px){.hero{padding-top:36px}.hero h1{font-size:26px;margin-bottom:16px}.hero__eyebrow{margin-bottom:10px}}
